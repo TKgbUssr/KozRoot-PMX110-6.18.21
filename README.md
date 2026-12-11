@@ -1,7 +1,15 @@
-> **按手机的系统版本与内核选仓库（Choose by ColorOS build / kernel）**
-> - **ColorOS 17.0.2.301 及以上**，内核 `6.18.21-android17-5-g5489049a8442-ab16881216-4k` → 用独立仓库 [KozRoot301-PMX110-6.18.21](https://github.com/TKgbUssr/KozRoot301-PMX110-6.18.21)（KozRoot 301）。
-> - **ColorOS 17.0.1.x**，内核 `6.18.21-android17-5-gf957accaf563-ab15926176-4k` 或 `6.18.21-android17-5-g7fcbffcad3e1-ab16353812-4k` → 用本仓库的 KozRoot（v1.x）。
-> 内核串对不上任何一行就说明固件还没适配，不要刷/不要启动提权。
+> [!WARNING]
+> **先确认手机的系统版本与内核，再决定用哪个仓库。**
+> **内核串对不上 = 固件未适配：不要刷入，也不要启动提权。**
+
+| 手机系统版本 | 内核 | 用哪个仓库 |
+|---|---|---|
+| ColorOS **17.0.2.301 及以上** | `6.18.21-android17-5-g5489049a8442-ab16881216-4k` | [**KozRoot301-PMX110-6.18.21 →**](https://github.com/TKgbUssr/KozRoot301-PMX110-6.18.21) |
+| ColorOS **17.0.1.x** | `6.18.21-android17-5-gf957accaf563-ab15926176-4k`<br>`6.18.21-android17-5-g7fcbffcad3e1-ab16353812-4k` | **本仓库（KozRoot v1.x）** |
+
+**Choose by ColorOS build / kernel:** ColorOS 17.0.2.301+ → KozRoot301 repo; ColorOS 17.0.1.x → this repo.
+
+---
 # KozRoot
 
 作者：**Kozmiztar / kgb玉米**
