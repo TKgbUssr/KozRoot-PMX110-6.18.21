@@ -1,3 +1,6 @@
+> **版本说明：KozRoot 301 及之后的新版本已迁移到独立仓库 [KozRoot301-PMX110-6.18.21](https://github.com/TKgbUssr/KozRoot301-PMX110-6.18.21)（当前最新 v0.1.5d78）。**
+> **Version note: KozRoot 301 and later releases now live in [KozRoot301-PMX110-6.18.21](https://github.com/TKgbUssr/KozRoot301-PMX110-6.18.21).**
+> 本仓库只保留 301 之前的 KozRoot（v1.x）版本，不再更新。
 # KozRoot
 
 作者：**Kozmiztar / kgb玉米**
