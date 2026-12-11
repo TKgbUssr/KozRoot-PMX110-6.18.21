@@ -1,6 +1,7 @@
-> **版本说明：KozRoot 301 及之后的新版本已迁移到独立仓库 [KozRoot301-PMX110-6.18.21](https://github.com/TKgbUssr/KozRoot301-PMX110-6.18.21)（当前最新 v0.1.5d78）。**
-> **Version note: KozRoot 301 and later releases now live in [KozRoot301-PMX110-6.18.21](https://github.com/TKgbUssr/KozRoot301-PMX110-6.18.21).**
-> 本仓库只保留 301 之前的 KozRoot（v1.x）版本，不再更新。
+> **按手机的系统版本与内核选仓库（Choose by ColorOS build / kernel）**
+> - **ColorOS 17.0.2.301 及以上**，内核 `6.18.21-android17-5-g5489049a8442-ab16881216-4k` → 用独立仓库 [KozRoot301-PMX110-6.18.21](https://github.com/TKgbUssr/KozRoot301-PMX110-6.18.21)（KozRoot 301）。
+> - **ColorOS 17.0.1.x**，内核 `6.18.21-android17-5-gf957accaf563-ab15926176-4k` 或 `6.18.21-android17-5-g7fcbffcad3e1-ab16353812-4k` → 用本仓库的 KozRoot（v1.x）。
+> 内核串对不上任何一行就说明固件还没适配，不要刷/不要启动提权。
 # KozRoot
 
 作者：**Kozmiztar / kgb玉米**
