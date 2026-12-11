@@ -52,7 +52,7 @@ KozRoot 是一个针对 **OPPO Find X10 Pro Max（PMX110，MT6995，Android 17 /
 | 版本 | 内核 |
 |---|---|
 | ColorOS 17.0.1.109 及以前 | `6.18.21-android17-5-gf957accaf563-ab15926176-4k` |
-| ColorOS 17.0.1.202 及以后 | `6.18.21-android17-5-g7fcbffcad3e1-ab16353812-4k` |
+| ColorOS 17.0.1.202 ～ 17.0.2.x（301 之前） | `6.18.21-android17-5-g7fcbffcad3e1-ab16353812-4k` |
 
 ## 仓库结构
 
